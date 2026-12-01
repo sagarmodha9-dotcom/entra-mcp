@@ -12,3 +12,4 @@ config.toml
 # build/test artefacts
 *.egg-info/
 .pytest_cache/
+audit/*.lock

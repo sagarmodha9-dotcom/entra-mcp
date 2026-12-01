@@ -2,6 +2,7 @@
 name = "entra-mcp"
 version = "0.1.0"
 description = "Approval-gated MCP server for Microsoft Entra ID and Intune over Microsoft Graph: 7 reads, 7 identity writes behind human approval, 2 device actions"
+readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -15,6 +16,11 @@ dependencies = [
 [project.optional-dependencies]
 test = ["pytest>=8", "pytest-asyncio>=0.23"]
 demo = ["playwright>=1.50"]        # demo/record.py; then `python -m playwright install chromium` once
+
+[project.urls]
+Homepage = "https://github.com/sagarmodha9-dotcom/entra-mcp"
+Issues = "https://github.com/sagarmodha9-dotcom/entra-mcp/issues"
+Changelog = "https://github.com/sagarmodha9-dotcom/entra-mcp/blob/main/CHANGELOG.md"
 
 [project.scripts]
 entra-mcp = "entra_mcp.server:main"

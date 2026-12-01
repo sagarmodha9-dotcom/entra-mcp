@@ -27,13 +27,13 @@ live-validated" line. Nothing in this README claims a tool works unless that fil
 category (implemented / mock-tested / live-tested / pending / blocked), the remaining blockers and the release
 checklist are in `ACCEPTANCE.md`. A ten-minute walkthrough of what a reviewer sees is in `DEMO.md`.
 
-![architecture](docs/architecture.png)
+![architecture](https://raw.githubusercontent.com/sagarmodha9-dotcom/entra-mcp/main/docs/architecture.png)
 
 <sub>Also as SVG: [docs/architecture.svg](docs/architecture.svg)</sub>
 
 ## Demo (simulated, 2 minutes)
 
-![demo](docs/demo.gif)
+![demo](https://raw.githubusercontent.com/sagarmodha9-dotcom/entra-mcp/main/docs/demo.gif)
 
 **Everything in this recording is simulated.** It runs the real server code (schemas, allowlist, target guard,
 approval store, write engine, audit log) against the in-repo fake Graph transport, on a fictional tenant
