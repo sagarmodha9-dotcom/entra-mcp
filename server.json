@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sagarmodha9-dotcom/entra-mcp",
+  "title": "Entra ID and Intune (approval-gated)",
+  "description": "Microsoft Entra ID and Intune help-desk reads and human-approved writes over Microsoft Graph.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/sagarmodha9-dotcom/entra-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "entra-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

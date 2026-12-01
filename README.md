@@ -1,5 +1,7 @@
 # entra-mcp
 
+<!-- mcp-name: io.github.sagarmodha9-dotcom/entra-mcp -->
+
 An approval-gated [MCP](https://modelcontextprotocol.io) server that lets an AI client (Claude Desktop) answer help-desk
 questions from a live Microsoft Entra ID + Intune tenant over Microsoft Graph v1.0: is this user enabled, when did
 they last sign in, what groups and MFA methods do they have, what did their recent sign-ins look like, what devices
@@ -255,6 +257,20 @@ Milestone 2: second app registration (delegated, device-code flow), approval obj
 revoke sessions, group add/remove). Milestone 4: Intune `sync_device` and `reboot_device` on listed test devices
 only; wipe and retire are never registered as tools. Each milestone gets its own permissions, live results and
 evidence rows before anything is described as working.
+
+## Used by
+
+[AI Service Desk Agent](https://github.com/sagarmodha9-dotcom/it-kb-assistant#real-entra-id-through-entra-mcp-two-approval-gates):
+its group access workflow calls this server as an MCP client for a live account read (`get_user`) and a live
+group change (`add_to_group`, verified with `list_user_groups`). The request passes that project's group-owner
+approval first and this server's human approval second. It polls `list_pending_approvals` while it waits and
+calls `approve` only after a person has approved. That path has mocked tests in the other repository; its live
+run is recorded there, not here.
+
+## Feedback
+
+Tried it, hit a problem, or want a tool added? [Open an issue](https://github.com/sagarmodha9-dotcom/entra-mcp/issues/new).
+If you run it against your own test tenant, I would like to hear what worked and what did not.
 
 ## License
 
